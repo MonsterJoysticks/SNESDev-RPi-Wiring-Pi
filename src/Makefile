@@ -1,7 +1,7 @@
 CC=gcc
 SRCDIR=.
 BUILDDIR=../build
-CFLAGS=-Wall -O3
+CFLAGS=-Wall -O3 -Wno-error=incompatible-pointer-types
 LIBS=-lwiringPi -lpthread -lrt -lconfuse $(LDFLAGS)
 
 TARGET := SNESDev

@@ -37,8 +37,7 @@
 /* sends a key event to the virtual device */
 static void send_key_event(int fd, unsigned int keycode, int keyvalue, unsigned int evtype) {
 	struct input_event event;
-	gettimeofday(&event.time, NULL);
-
+	
 	event.type = evtype;
 	event.code = keycode;
 	event.value = keyvalue;
@@ -117,7 +116,6 @@ int16_t uinput_gpad_close(UINP_GPAD_DEV* const gpad) {
 /* sends a key event to the virtual device */
 int16_t uinput_gpad_write(UINP_GPAD_DEV* const gpad, uint16_t keycode, int16_t keyvalue, uint16_t evtype) {
 	struct input_event event;
-	gettimeofday(&event.time, NULL);
 
 	event.type = evtype;
 	event.code = keycode;

@@ -34,7 +34,6 @@
 
 #include "uinput_kbd.h"
 
-
 /* Setup the uinput keyboard device */
 int16_t uinput_kbd_open(UINP_KBD_DEV* const kbd)
 {
@@ -81,7 +80,6 @@ int16_t uinput_kbd_close  (UINP_KBD_DEV* const kbd)
 int16_t uinput_kbd_write(UINP_KBD_DEV* const kbd, unsigned int keycode, int keyvalue, unsigned int evtype)
 {
 	struct input_event event;
-	gettimeofday(&event.time, NULL);
 
 	event.type = evtype;
 	event.code = keycode;
